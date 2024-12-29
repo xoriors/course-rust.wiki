@@ -13,7 +13,7 @@
 
 ## Final project
 
-- https://github.com/practical-tutorials/proj4ect-based-learning?tab=readme-ov-file#rust
+- https://github.com/practical-tutorials/project-based-learning?tab=readme-ov-file#rust
 - chat app https://drive.google.com/file/d/15g0vkQRuxt7pYZL_G6i0apj8TSsV68BY/view?usp=drivesdk
 - password manager
 - encrypted sticky notes
