@@ -1,6 +1,6 @@
 ## Into the course
 
-- projects from The Rust Book
+- Projects from The Rust Book
 - Building a Doubly Linked List in Unsafe Rust  
 - Create a Macro to Read From stdin, Parse the Tokens, Replace Them, and Write to stdout  
 - Create a Workspace Project That Has Implementations of a trait in 2 Modules  
