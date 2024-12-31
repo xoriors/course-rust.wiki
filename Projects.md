@@ -25,3 +25,4 @@
 - Python library written in Rust using pyo3 to speedup slower Python functions, maybe regex lib
 - VPN client
 - load balancer with tokio
+- Custom interpreter that understand arithmetic operations with grammar and syntax of your choice
