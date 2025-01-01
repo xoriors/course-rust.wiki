@@ -1,5 +1,6 @@
-- Videos about the book https://m.youtube.com/watch?v=OX9HJsJUDxA&list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8
-- The Dark Arts of Unsafe Rust https://doc.rust-lang.org/nomicon/
+- [Videos about the book](https://m.youtube.com/watch?v=OX9HJsJUDxA&list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8)
+- [The Dark Arts of Unsafe Rust](https://doc.rust-lang.org/nomicon/)
+- [Lifetimes](https://www.youtube.com/watch?v=gRAVZv7V91Q)
 - Learn by doing
   https://mo8it.com/blog/rustlings-rewrite/
   https://blog.jetbrains.com/education/2019/12/19/rustlings-course-adaptation/
