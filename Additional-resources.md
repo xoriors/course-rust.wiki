@@ -7,9 +7,13 @@
   - https://blog.jetbrains.com/education/2019/12/19/rustlings-course-adaptation/
 
 - Learn about liked lists and also about Option https://rust-unofficial.github.io/too-many-lists/
-- Networking
-  - https://tokio.rs/tokio/tutorial
-  - https://rust-lang.github.io/async-book/01_getting_started/01_chapter.html
+
+Async:
+- https://tokio.rs/tokio/tutorial
+- https://rust-lang.github.io/async-book/01_getting_started/01_chapter.html
+- https://areweasyncyet.rs/
+
+Networking:
   - https://ibraheem.ca/posts/too-many-web-servers/
   - https://www.howtocodeit.com/articles/master-hexagonal-architecture-rust
 - Improve your Rust APIs with the type state pattern https://youtu.be/_ccDqRTx-JU?si=uBUYJbu4JCmt_YGW
