@@ -18,11 +18,18 @@
 - password manager
 - encrypted sticky notes
 - logs parser and analyzer
-- 1 billions rows challenge (this is an interesting  one) https://github.com/gunnarmorling/1brc
+- 1 billion rows challenge (this is an interesting  one) https://github.com/gunnarmorling/1brc
 - encrypted filesystem exposed with fuse3
 - distributed filesystem 
 - mini Redis
-- Python library written in Rust using pyo3 to speedup slower Python functions, maybe regex lib
+- Python library written in Rust using pyo3 to speed slower Python functions, maybe regex lib
 - VPN client
 - load balancer with tokio
-- Custom interpreter that understand arithmetic operations with grammar and syntax of your choice
+- Custom interpreter that understands arithmetic operations with grammar and syntax of your choice
+
+Networking with eBPF:
+- Build a security tool that detects suspicious activities like privilege escalation, unauthorized file access, or process anomalies
+- Develop a tool that captures network traffic and provides insights into packet latency, bandwidth usage, and protocol-level statistics in real-time
+- Build a lightweight load balancer that reacts to traffic patterns in real-time.
+- Build a firewall that adapts dynamically to traffic patterns and threat levels
+- Implement an intelligent auto-scaler for containerized workloads using real-time insights from eBPF
