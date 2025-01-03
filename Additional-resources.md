@@ -6,7 +6,7 @@
   - https://github.com/mainmatter/100-exercises-to-learn-rust
   - https://blog.jetbrains.com/education/2019/12/19/rustlings-course-adaptation/
 
-- Learn about liked lists and also about Option https://rust-unofficial.github.io/too-many-lists/
+Learn about liked lists and also about Option https://rust-unofficial.github.io/too-many-lists/
 
 Async:
 - https://tokio.rs/tokio/tutorial
@@ -16,8 +16,10 @@ Async:
 Networking:
   - https://ibraheem.ca/posts/too-many-web-servers/
   - https://www.howtocodeit.com/articles/master-hexagonal-architecture-rust
-- Improve your Rust APIs with the type state pattern https://youtu.be/_ccDqRTx-JU?si=uBUYJbu4JCmt_YGW
-  - https://youtu.be/oY0XwMOSzq4?si=jrWb6HY8lQ7BwyWy
-  - https://doc.rust-lang.org/nomicon/borrow-splitting.html
-  - https://youtu.be/gof_OEv71Aw?si=9agRjeHULpXM_HQS
-  - https://marabos.nl/atomics/
+
+Improve your Rust APIs with the type state pattern https://youtu.be/_ccDqRTx-JU?si=uBUYJbu4JCmt_YGW
+ 
+- https://youtu.be/oY0XwMOSzq4?si=jrWb6HY8lQ7BwyWy
+- https://doc.rust-lang.org/nomicon/borrow-splitting.html
+- https://youtu.be/gof_OEv71Aw?si=9agRjeHULpXM_HQS
+- https://marabos.nl/atomics/
