@@ -14,18 +14,23 @@
 ## Final project
 
 - https://github.com/practical-tutorials/project-based-learning?tab=readme-ov-file#rust
-- chat app https://drive.google.com/file/d/15g0vkQRuxt7pYZL_G6i0apj8TSsV68BY/view?usp=drivesdk
-- password manager
-- encrypted sticky notes
-- logs parser and analyzer
+- Chat app https://drive.google.com/file/d/15g0vkQRuxt7pYZL_G6i0apj8TSsV68BY/view?usp=drivesdk
+- Password manager
+- Encrypted sticky notes
+- Logs parser and analyzer
 - 1 billion rows challenge (this is an interesting  one) https://github.com/gunnarmorling/1brc
-- encrypted filesystem exposed with fuse3
-- distributed filesystem 
-- mini Redis
+- Encrypted filesystem exposed with fuse3
+- Distributed filesystem 
 - Python library written in Rust using pyo3 to speed slower Python functions, maybe regex lib
 - VPN client
-- load balancer with tokio
+- Load balancer with tokio
 - Custom interpreter that understands arithmetic operations with grammar and syntax of your choice
+- Relational SQL database
+- NoSQL versioned key-value/document database
+- URL shortener
+- Website/service health checker
+- File sync service
+- Proxy
 
 Networking with eBPF:
 - Build a security tool that detects suspicious activities like privilege escalation, unauthorized file access, or process anomalies
