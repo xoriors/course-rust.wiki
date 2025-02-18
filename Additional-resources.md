@@ -1,19 +1,21 @@
 - [Videos about the book](https://m.youtube.com/watch?v=OX9HJsJUDxA&list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8)
 - [The Dark Arts of Unsafe Rust](https://doc.rust-lang.org/nomicon/)
 - [Lifetimes](https://www.youtube.com/watch?v=gRAVZv7V91Q)
-- Learn by doing
-  - https://mo8it.com/blog/rustlings-rewrite/https://mo8it.com/blog/rustlings-rewrite/
+
+# Learn by doing
+  - https://github.com/rust-lang/rustlings
+  - https://doc.rust-lang.org/rust-by-example/
   - https://github.com/mainmatter/100-exercises-to-learn-rust
   - https://blog.jetbrains.com/education/2019/12/19/rustlings-course-adaptation/
 
 Learn about liked lists and also about Option https://rust-unofficial.github.io/too-many-lists/
 
-Async:
+# Async:
 - https://tokio.rs/tokio/tutorial
 - https://rust-lang.github.io/async-book/01_getting_started/01_chapter.html
 - https://areweasyncyet.rs/
 
-Networking:
+# Networking:
   - https://ibraheem.ca/posts/too-many-web-servers/
   - https://www.howtocodeit.com/articles/master-hexagonal-architecture-rust
 
