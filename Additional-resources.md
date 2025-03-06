@@ -1,6 +1,7 @@
 - [Videos about the book](https://m.youtube.com/watch?v=OX9HJsJUDxA&list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8)
 - [The Dark Arts of Unsafe Rust](https://doc.rust-lang.org/nomicon/)
 - [Lifetimes](https://www.youtube.com/watch?v=gRAVZv7V91Q)
+- [Shoer videos - Let's get Rusty](https://youtube.com/@letsgetrusty?si=_myhbaptl_pqJHab)
 
 # Learn by doing
   - https://github.com/rust-lang/rustlings
